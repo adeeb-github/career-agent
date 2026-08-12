@@ -31,8 +31,25 @@ companies:
   - {ats: greenhouse, slug: coinbase,    name: Coinbase}
   - {ats: greenhouse, slug: reddit,      name: Reddit}
   - {ats: lever,      slug: voleon,      name: Voleon}
+  
 
   - {ats: ashby,      slug: openai,      name: OpenAI}
   - {ats: ashby,      slug: ramp,        name: Ramp}
   - {ats: ashby,      slug: linear,      name: Linear}
   - {ats: ashby,      slug: vanta,       name: Vanta}
+
+  - {ats: lever, slug: stable-money1, name: Stable Money}
+  - {ats: lever, slug: netomi, name: Netomi}
+  - {ats: ashby, slug: ontic, name: Ontic}
+  - {ats: ashby, slug: almabase, name: Almabase}
+  - {ats: ashby, slug: reo-dev, name: Reo.Dev}
+  - {ats: ashby, slug: ema, name: Ema}
+  - {ats: ashby, slug: bolna, name: Bolna AI} 
+  - {ats: ashby, slug: sardine, name: Sardine}
+  - {ats: lever, slug: zimperium, name: Zimperium}
+  - {ats: lever, slug: onehouse, name: Onehouse}
+  - {ats: lever, slug: saviynt, name: Saviynt}
+  - {ats: lever, slug: oaknorth.ai, name: OakNorth}
+  - {ats: lever, slug: weloglobal, name: Welo Global}
+  - {ats: ashby, slug: playpowerlabs, name: PlayPower Labs}
+  - {ats: ashby, slug: skyflow, name: Skyflow}
